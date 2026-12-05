@@ -1,0 +1,60 @@
+.secao-explicacao {
+    padding: 60px 20px 30px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.caixa-texto {
+    width: 100%;
+    max-width: 900px;
+    background-color: #D3C7B4;
+    border: 1px solid #9E8F7A;
+    border-radius: 6px;
+    padding: 45px 50px;
+    box-sizing: border-box;
+}
+
+.caixa-texto p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #2B2620;
+    margin-top: 0;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.caixa-texto p:last-child {
+    margin-bottom: 0;
+}
+
+.secao-fontes {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto 60px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.secao-fontes h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2B2620;
+    text-transform: capitalize;
+}
+
+.secao-fontes p {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: 17px;
+    color: #2B2620;
+}
+
+.secao-fontes a {
+    color: #4A3822;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.secao-fontes a:hover {
+    color: #1F1810;
+}

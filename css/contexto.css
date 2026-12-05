@@ -1,0 +1,88 @@
+.destaque {
+    background: linear-gradient(rgba(82, 64, 33, 0.67), rgba(233, 214, 178, 0.67) 100%), url('../imagens/dentronavio.jpg');
+    height: 600px; 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.intro {
+    max-width: 800px;
+}
+
+.intro h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #242424;
+    text-transform: uppercase;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #242424;
+}
+
+.secao-conteudo {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.coiso {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.bloco-item {
+    background-color: #A79A88;
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.texto-bloco {
+    flex: 1;
+}
+
+.texto-bloco h4 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #2b2620;
+}
+
+.texto-bloco p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2b2620;
+}
+
+.imagem-bloco {
+    width: 260px;
+    min-width: 260px;
+    height: 180px;
+    background-color: #D9D9D9;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagem-bloco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

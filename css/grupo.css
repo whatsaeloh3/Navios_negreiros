@@ -1,0 +1,77 @@
+.time {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #DCD4C6;
+}
+
+.equipe {
+    width: 100%;
+    max-width: 1200px; 
+    display: flex;
+    justify-content: center;
+}
+
+.painel-grupo {
+    width: 100%;
+    background-color: #D3C7B4;
+    border: 1px solid #9E8F7A;
+    border-radius: 6px;
+    padding: 40px 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+painel-grupo {
+    width: 100%;
+    background-color: #D3C7B4;
+    border: 1px solid #9E8F7A;
+    border-radius: 6px;
+    padding: 60px 40px; 
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+.cardcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.equipe-card {
+    background-color: #A79A88;
+    border-radius: 8px;
+    padding: 35px 20px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.equipe-card h3 {
+    font-size: 16px;
+    color: #2B2620;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.equipe-card p {
+    font-size: 14px;
+    color: #2B2620;
+    margin: 0;
+    text-align: center;
+}
+
+.avatar-img {
+    width: 120px;
+    height: 120px; 
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    display: block;
+    background-color: #D9D9D9;
+}
